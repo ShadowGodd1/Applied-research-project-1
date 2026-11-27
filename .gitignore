@@ -10,6 +10,9 @@ reports/
 # --- written report: kept outside the repository -------------------------
 report/
 
+# --- personal study material ---------------------------------------------
+study/
+
 # --- local build output and secrets --------------------------------------
 *.zip
 .streamlit/secrets.toml
